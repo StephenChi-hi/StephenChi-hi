@@ -20,6 +20,13 @@
 ![](https://github-profile-trophy.vercel.app/?username=StephenChi-hi&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 # 🚀 Featured Projects
+
+### [PasBills | Personal finance manager](https://www.cybalbuzz.com/tools/pasbills)
+A personal finance application that tracks expenses and provides AI-driven insights into spending habits.
+<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="https://res.cloudinary.com/dcb4ilgmr/image/upload/v1775307098/cybalbuzz/Screenshot_2026-04-04_at_7.57.21_AM_u8d89l.png" />
+<br />
+<br />
+
 ### [BeelyDrop Logistics & Shopping Platform](https://beelydrop-web2.vercel.app)
 A responsive logistics web app with real-time delivery tracking.
 <img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="https://res.cloudinary.com/dgyeks8pr/image/upload/v1747599291/f9100939-c942-4092-a836-5cf2ff98928a.png" />
@@ -40,17 +47,15 @@ Room and apartment booking system with automated backend workflows.
 <br />
 <br />
 
-### [Platform](https://beelydrop-web2.vercel.app)
+
+### [QR Code Generator](https://www.cybalbuzz.com/tools/qr-code-generator)
 A responsive logistics web app with real-time delivery tracking.
-<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="srcd" />
+<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="https://res.cloudinary.com/dfdvenomd/image/upload/v1774027208/samples/507b089c-4c4b-4d43-9c04-530140298338.png" />
 <br />
 <br />
 
-### [Platform](https://beelydrop-web2.vercel.app)
-A responsive logistics web app with real-time delivery tracking.
-<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="srcd" />
-<br />
-<br />
+
+
 
 
 

@@ -8,6 +8,9 @@
 
 # 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Quasar](https://img.shields.io/badge/Quasar-16B7FB?style=for-the-badge&logo=quasar&logoColor=black) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
+
+
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=StephenChi-hi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=StephenChi-hi&theme=dark&hide_border=false)<br/>
@@ -15,6 +18,41 @@
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=StephenChi-hi&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+# 🚀 Featured Projects
+### [BeelyDrop Logistics & Shopping Platform](https://beelydrop-web2.vercel.app)
+A responsive logistics web app with real-time delivery tracking.
+<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="https://res.cloudinary.com/dgyeks8pr/image/upload/v1747599291/f9100939-c942-4092-a836-5cf2ff98928a.png" />
+<br />
+<br />
+
+
+### [Next-Gadgets Ecommerce Store](https://next-gadgets-git-main-codefiles.vercel.app/)
+A sleek and fast online store for selling gaming gadgets.
+<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="https://res.cloudinary.com/dgyeks8pr/image/upload/v1747599798/a509eb7f-1901-44a2-a13c-6ca538a6fa70.png" />
+
+<br />
+<br />
+
+### [Real Estate Booking App](https://satellite-apartments.vercel.app/)
+Room and apartment booking system with automated backend workflows.
+<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="https://res.cloudinary.com/dgyeks8pr/image/upload/v1747600126/7d1eb712-2e12-4f8a-b427-0713b3eb741a.png" />
+<br />
+<br />
+
+### [Platform](https://beelydrop-web2.vercel.app)
+A responsive logistics web app with real-time delivery tracking.
+<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="srcd" />
+<br />
+<br />
+
+### [Platform](https://beelydrop-web2.vercel.app)
+A responsive logistics web app with real-time delivery tracking.
+<img width="1439" height="768" alt="Screenshot 2026-06-13 at 1 00 49 PM" src="srcd" />
+<br />
+<br />
+
+
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
@@ -24,25 +62,8 @@
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-I'm a passionate and results-driven software developer and project manger with a strong interest in:
 
-- 🌐 **Web Technology**
-- 🧠 **Solving Complex Problems**
-- 🤖 **AI Tech**
-- 🔗 **Web3 Engineering**
-- 🧪 **Scientific Innovations and Research**
- 
----
 
- ### 🤝 Open to Collaborate On
-
-- 💸 FinTech Projects  
-- 🛍️ E-commerce Platforms  
-- ⚙️ Engineering & Research Projects 
-- 🌐 Web3 & AI Innovations  
-- 🧠 Any tech-related challenges that spark curiosity
-
----
 <!---
 StephenChi-hi/StephenChi-hi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.

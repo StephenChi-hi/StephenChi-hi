@@ -16,6 +16,7 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=StephenChi-hi&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=StephenChi-hi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+<!---
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=StephenChi-hi&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
@@ -54,6 +55,7 @@ A responsive logistics web app with real-time delivery tracking.
 <br />
 <br />
 
+--->
 
 
 
